@@ -45,8 +45,4 @@ I'm still learning, and I want to go much deeper. Not only to use the models, bu
 
 ## Before you go
 
-Did you like my profile?
-
-**Yes** 💜
-
-The "No" button ran away. [Come say hi on LinkedIn](https://www.linkedin.com/in/reemnifs)
+If you're curious about something too, [come say hi on LinkedIn](https://www.linkedin.com/in/reemnifs) 💜
